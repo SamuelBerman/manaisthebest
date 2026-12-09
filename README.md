@@ -2,7 +2,7 @@
 
 A very official, extremely scientific, totally unbiased website. 🐨
 
-Lives at **https://samuelberman.github.io/manaisthebest/** once GitHub Pages is switched on.
+Lives at **https://manaisthebest.com/**.
 
 ## Publish it
 
