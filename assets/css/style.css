@@ -767,6 +767,17 @@ html:not(.js) .marker {
   object-fit: cover;
 }
 
+/* Cut-out photo: show all of her (ears included) over the sunburst */
+.player-card__art .player-card__photo {
+  inset: 4% 0 0;
+  height: 96%;
+  object-fit: contain;
+  object-position: center bottom;
+  filter: drop-shadow(0 10px 12px rgba(80, 60, 40, 0.25));
+  transform-origin: 50% 100%;
+  animation: bob-big 3.6s ease-in-out infinite;
+}
+
 .mascot {
   position: relative;
   font-size: clamp(4.6rem, 18vw, 6rem);

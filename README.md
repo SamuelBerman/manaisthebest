@@ -16,7 +16,7 @@ It's plain HTML, CSS and JavaScript, with no build step. Edit a file, push, and 
 
 - **All the words** are in `index.html`. The love letter is near the bottom (search for "Dear Macha"). It's signed "your biggest fan", so swap in your own name if you like.
 - **Fortunes**: the `FORTUNES`, `ITEMS`, `COLORS`, `LOVE` and `HUGS` lists in `assets/js/main.js`.
-- **A photo on the player card**: save a picture as `assets/img/mana.jpg`, then in `index.html` replace the `<span class="mascot">…</span>` block with `<img src="assets/img/mana.jpg" alt="Mana">`. A comment marks the spot.
+- **The player-card photo** is `assets/img/mana.webp`. To change it, replace that file (a cut-out with a transparent background looks best) or point the `player-card__photo` image in `index.html` at a new one.
 - **Colors** are CSS variables at the top of `assets/css/style.css`.
 
 ## Preview on your computer
