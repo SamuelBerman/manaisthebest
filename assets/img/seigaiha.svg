@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="120" height="60" viewBox="0 0 100 50">
+  <defs>
+    <g id="w">
+      <circle r="50" fill="#8cb262"/>
+      <g fill="none" stroke="#acca82" stroke-width="2.6">
+        <circle r="46.5"/>
+        <circle r="37.5"/>
+        <circle r="28.5"/>
+        <circle r="19.5"/>
+        <circle r="10.5"/>
+      </g>
+    </g>
+  </defs>
+  <use href="#w" xlink:href="#w" x="50" y="-25"/>
+  <use href="#w" xlink:href="#w" x="0" y="0"/>
+  <use href="#w" xlink:href="#w" x="100" y="0"/>
+  <use href="#w" xlink:href="#w" x="50" y="25"/>
+  <use href="#w" xlink:href="#w" x="0" y="50"/>
+  <use href="#w" xlink:href="#w" x="100" y="50"/>
+  <use href="#w" xlink:href="#w" x="50" y="75"/>
+</svg>

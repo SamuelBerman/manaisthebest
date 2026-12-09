@@ -1,0 +1,612 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Mana is the best 🍵</title>
+  <meta name="description" content="A very official, extremely scientific, totally unbiased website about Mana. Scroll for proof.">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="theme-color" content="#fbf5ea">
+  <meta name="color-scheme" content="light only">
+
+  <!-- Link preview (iMessage, LINE, etc.) -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Mana is the best">
+  <meta property="og:title" content="Mana is the best 🍵🐨">
+  <meta property="og:description" content="A very official, extremely scientific, totally unbiased website. Scroll for proof.">
+  <meta property="og:url" content="https://samuelberman.github.io/manaisthebest/">
+  <meta property="og:image" content="https://samuelberman.github.io/manaisthebest/assets/img/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Mana is the best, with a matcha and a koala">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="assets/img/favicon-32.png" sizes="32x32" type="image/png">
+  <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;700&family=Fraunces:ital,opsz,wght,SOFT,WONK@0,9..144,100..900,0..100,0..1;1,9..144,100..900,0..100,0..1&family=Nunito:ital,wght@0,400;0,600;0,700;0,800;0,900;1,700&display=swap">
+  <link rel="stylesheet" href="assets/css/style.css">
+
+  <script>
+    // Hide scroll-reveal content until the script takes over (and show it anyway if the script never loads).
+    document.documentElement.classList.add('js');
+    setTimeout(function () { if (!window.__mana) document.documentElement.classList.remove('js'); }, 3500);
+  </script>
+  <script src="assets/js/main.js" defer></script>
+</head>
+<body>
+
+  <!-- Scroll progress, with a koala riding along (psst: tap the koala) -->
+  <div class="progress" aria-hidden="true">
+    <div class="progress__bar"></div>
+    <span class="progress__koala" title="psst… tap me">🐨</span>
+  </div>
+
+  <canvas class="petals" aria-hidden="true"></canvas>
+
+  <main id="top">
+
+    <!-- ============================== HERO ============================== -->
+    <section class="hero">
+      <div class="hero__blobs" aria-hidden="true">
+        <span class="blob blob--pink"></span>
+        <span class="blob blob--green"></span>
+        <span class="blob blob--butter"></span>
+      </div>
+
+      <div class="hero__stickers" aria-hidden="true">
+        <span class="sticker" data-depth="0.45" style="--n:0">🍵</span>
+        <span class="sticker" data-depth="0.7" style="--n:1">🐨</span>
+        <span class="sticker" data-depth="0.3" style="--n:2">🌸</span>
+        <span class="sticker" data-depth="0.55" style="--n:3">🍡</span>
+        <span class="sticker" data-depth="0.25" style="--n:4">💚</span>
+        <span class="sticker" data-depth="0.4" style="--n:5">✨</span>
+      </div>
+
+      <div class="hero__content">
+        <p class="hero__pill"><span class="hero__pill-dot" aria-hidden="true">🍵</span> hi macha!</p>
+
+        <h1 class="hero__title">
+          <span class="sr-only">Mana is the best.</span>
+          <span class="hero__name" aria-hidden="true"><span class="hero__letter" style="--i:0"><span>M</span></span><span class="hero__letter" style="--i:1"><span>a</span></span><span class="hero__letter" style="--i:2"><span>n</span></span><span class="hero__letter" style="--i:3"><span>a</span></span></span>
+          <span class="hero__tag" aria-hidden="true">is the <span class="squiggle">best<svg viewBox="0 0 120 16" focusable="false"><path pathLength="1" d="M3 9 C 13 2, 23 2, 33 8 S 53 15, 63 8 S 83 2, 93 8 S 111 14, 117 7"/></svg></span>.</span>
+        </h1>
+
+        <p class="hero__lede">A very official, extremely scientific, totally unbiased<sup>*</sup> website about my favorite person in the whole world.</p>
+        <p class="hero__fine"><sup>*</sup>okay, it's a little biased</p>
+      </div>
+
+      <a class="scroll-cue" href="#exhibit-a">
+        <span>scroll for proof</span>
+        <span class="scroll-cue__arrow" aria-hidden="true">↓</span>
+      </a>
+    </section>
+
+
+    <!-- ======================= EXHIBIT A: GIRLFRIEND ======================= -->
+    <section class="exhibit exhibit--gf" id="exhibit-a" aria-labelledby="gf-title">
+      <div class="wrap">
+        <header class="exhibit__head reveal">
+          <p class="exhibit__label"><span class="exhibit__tag">Exhibit A</span> the girlfriend</p>
+          <h2 class="exhibit__title" id="gf-title">The most <mark class="marker">awesome</mark> girlfriend in the known universe.</h2>
+          <p class="exhibit__sub">Possibly the unknown universe too. Scientists are still checking.</p>
+        </header>
+
+        <div class="gf-grid">
+          <div class="card-stage reveal">
+            <article class="player-card" aria-label="Player card for Mana">
+              <div class="player-card__inner">
+                <div class="player-card__top">
+                  <span class="rarity">★ Legendary</span>
+                  <span>HP ∞</span>
+                </div>
+
+                <div class="player-card__art">
+                  <!-- Want a photo here instead? Swap the mascot for: <img src="assets/img/mana.jpg" alt="Mana"> -->
+                  <span class="mascot" aria-hidden="true">
+                    <span class="mascot__crown">👑</span>
+                    <span class="mascot__cup">🍵</span>
+                  </span>
+                  <span class="twinkle twinkle--1" aria-hidden="true">✨</span>
+                  <span class="twinkle twinkle--2" aria-hidden="true">✨</span>
+                  <span class="twinkle twinkle--3" aria-hidden="true">💗</span>
+                </div>
+
+                <div class="player-card__name">
+                  <h3>Mana</h3>
+                  <p>a.k.a. Macha<br>Girlfriend class</p>
+                </div>
+
+                <ul class="stats">
+                  <li style="--i:0"><span>Kindness</span><span class="stats__track"><span class="stats__fill" style="--v:100%"></span></span><b>100</b></li>
+                  <li style="--i:1"><span>Smarts</span><span class="stats__track"><span class="stats__fill" style="--v:100%"></span></span><b>100</b></li>
+                  <li style="--i:2"><span>Silliness</span><span class="stats__track"><span class="stats__fill" style="--v:100%"></span></span><b>100</b></li>
+                  <li style="--i:3" class="stats__overflow"><span>Cuteness</span><span class="stats__track"><span class="stats__fill" style="--v:168%"></span><span class="stats__warn">⚠ overflow</span></span><b>999+</b></li>
+                </ul>
+
+                <div class="player-card__move">
+                  <p class="player-card__move-name">🐨 Special move: Koala Mode</p>
+                  <p class="player-card__move-desc">Deals 1,000 cozy damage. Target cannot move. Target does not want to.</p>
+                </div>
+
+                <p class="player-card__foot"><span>No. 001 / 001</span><span>One of a kind</span></p>
+              </div>
+              <span class="player-card__glare" aria-hidden="true"></span>
+            </article>
+          </div>
+
+          <div class="notes">
+            <figure class="note reveal" style="--i:0"><span class="note__emoji" aria-hidden="true">☀️</span><p>She turns totally normal days into little adventures.</p></figure>
+            <figure class="note reveal" style="--i:1"><span class="note__emoji" aria-hidden="true">😂</span><p>She laughs at my jokes. Even the bad ones. <em>Especially</em> the bad ones.</p></figure>
+            <figure class="note reveal" style="--i:2"><span class="note__emoji" aria-hidden="true">🫶</span><p>She's kind to everyone, all the time, without even trying.</p></figure>
+            <figure class="note reveal" style="--i:3"><span class="note__emoji" aria-hidden="true">🏡</span><p>Being next to her feels like home.</p></figure>
+            <figure class="note reveal" style="--i:4"><span class="note__emoji" aria-hidden="true">🛋️</span><p>The best person in the world to do absolutely nothing with.</p></figure>
+            <figure class="note reveal" style="--i:5"><span class="note__emoji" aria-hidden="true">📣</span><p>She's my biggest cheerleader. (And I'm hers, forever.)</p></figure>
+          </div>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- ========================= EXHIBIT B: TEACHER ========================= -->
+    <section class="exhibit exhibit--teacher" id="exhibit-b" aria-labelledby="teacher-title">
+      <div class="wrap">
+        <div class="doodles reveal" aria-hidden="true">
+          <svg class="doodle doodle--star" viewBox="0 0 100 100" focusable="false"><path pathLength="1" d="M50 8 L61 38 L93 39 L67 58 L77 90 L50 71 L23 90 L33 58 L7 39 L39 38 Z"/></svg>
+          <svg class="doodle doodle--heart" viewBox="0 0 100 100" focusable="false"><path pathLength="1" d="M50 84 C 22 62, 8 44, 18 26 C 28 10, 46 14, 50 30 C 54 14, 72 10, 82 26 C 92 44, 78 62, 50 84 Z"/></svg>
+          <svg class="doodle doodle--aplus" viewBox="0 0 120 100" focusable="false"><path pathLength="1" d="M60 10 C 20 8, 6 40, 14 64 C 24 92, 92 96, 110 60 C 122 30, 94 8, 52 15"/><text x="60" y="68" text-anchor="middle">A+</text></svg>
+          <svg class="doodle doodle--apple" viewBox="0 0 100 100" focusable="false"><path pathLength="1" d="M50 32 C 32 20, 12 30, 14 54 C 16 80, 36 94, 50 86 C 64 94, 84 80, 86 54 C 88 30, 68 20, 50 32 Z"/><path pathLength="1" d="M50 32 C 49 24, 52 16, 58 10"/><path pathLength="1" d="M54 22 C 62 12, 74 14, 76 18 C 68 26, 60 26, 54 22 Z"/></svg>
+        </div>
+
+        <header class="exhibit__head reveal">
+          <p class="exhibit__label"><span class="exhibit__tag">Exhibit B</span> the teacher</p>
+          <p class="chalk-kicker">Today's lesson:</p>
+          <h2 class="chalk-title" id="teacher-title">Mana-sensei is a <em>great</em> teacher.</h2>
+        </header>
+
+        <div class="teacher-grid">
+          <article class="report-card reveal" aria-labelledby="report-title">
+            <span class="pin" aria-hidden="true"></span>
+            <header class="report-card__head">
+              <p class="report-card__kicker">Official report card</p>
+              <h3 id="report-title">Teacher: Mana</h3>
+            </header>
+            <table class="grades">
+              <caption class="sr-only">Mana's grades as a teacher</caption>
+              <tbody>
+                <tr><th scope="row">Patience <small>truly, endlessly patient</small></th><td><span class="grade">A+</span></td></tr>
+                <tr><th scope="row">Explaining things <small>so they finally click</small></th><td><span class="grade">A+</span></td></tr>
+                <tr><th scope="row">Making learning fun <small>yes, even the hard parts</small></th><td><span class="grade">A+</span></td></tr>
+                <tr><th scope="row">Caring about her students <small>every single one of them</small></th><td><span class="grade">A+</span></td></tr>
+                <tr><th scope="row">Being an inspiration <small>off the charts</small></th><td><span class="grade grade--circle">A+++</span></td></tr>
+              </tbody>
+            </table>
+            <p class="report-card__comment"><b>Comments</b> <span>Her students are so lucky to have her. (So am I.)</span></p>
+            <span class="gold-star" style="--i:0; --r:14deg; top:-1.2rem; right:-0.8rem" aria-hidden="true">⭐</span>
+            <span class="gold-star" style="--i:1; --r:-12deg; top:42%; right:-1.1rem" aria-hidden="true">⭐</span>
+            <span class="gold-star" style="--i:2; --r:8deg; bottom:-1rem; left:-0.6rem" aria-hidden="true">⭐</span>
+          </article>
+
+          <article class="quiz reveal" aria-labelledby="quiz-q">
+            <p class="quiz__tag">✏️ Pop quiz!</p>
+            <h3 id="quiz-q">Who is the best teacher?</h3>
+            <div class="quiz__options">
+              <button class="quiz__opt" type="button" data-reply="Correct! 100/100 💯"><b>A</b> Mana</button>
+              <button class="quiz__opt" type="button" data-reply="Also correct! 100/100 💯"><b>B</b> Mana-sensei</button>
+              <button class="quiz__opt" type="button" data-reply="Correct again! 100/100 💯"><b>C</b> Macha</button>
+              <button class="quiz__opt" type="button" data-reply="Extra credit! ⭐ 110/100"><b>D</b> All of the above</button>
+            </div>
+            <p class="quiz__result" aria-live="polite"></p>
+          </article>
+        </div>
+      </div>
+
+      <div class="chalk-ledge" aria-hidden="true">
+        <span class="chalk chalk--white"></span>
+        <span class="chalk chalk--pink"></span>
+        <span class="chalk chalk--yellow"></span>
+        <span class="eraser"></span>
+      </div>
+    </section>
+
+
+    <!-- ========================= EXHIBIT C: BEAUTY ========================= -->
+    <section class="exhibit exhibit--beauty" id="exhibit-c" aria-labelledby="beauty-title">
+      <div class="beauty-scroll">
+        <div class="beauty-sticky">
+          <div class="beauty-bokeh" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span></div>
+          <p class="exhibit__label"><span class="exhibit__tag">Exhibit C</span> the beauty</p>
+          <h2 class="sr-only" id="beauty-title">She is beautiful</h2>
+          <p class="scrub-text" data-scrub-text>You are so <em>beautiful.</em> Like, stop-me-mid-sentence, forget-what-I-was-saying, how-is-this-even-real <em>beautiful.</em> Inside and out, every single day.</p>
+        </div>
+      </div>
+
+      <div class="wrap mirror-wrap">
+        <div class="mirror reveal">
+          <span class="mirror__flower" aria-hidden="true">🌸</span>
+          <div class="mirror__frame">
+            <div class="mirror__glass">
+              <span class="mirror__idle" aria-hidden="true">✨</span>
+              <video class="mirror__video" playsinline muted autoplay aria-label="Your reflection"></video>
+              <p class="mirror__msg">It's you, Mana. It was always going to be you. 💕</p>
+              <span class="mirror__shine" aria-hidden="true"></span>
+            </div>
+          </div>
+          <span class="mirror__handle" aria-hidden="true"></span>
+        </div>
+
+        <div class="mirror-copy reveal">
+          <h3>Want to see the most beautiful person in the world?</h3>
+          <button class="btn btn--sakura" id="mirror-btn" type="button">Show me 🪞</button>
+          <p class="mirror-caption" aria-live="polite"></p>
+          <p class="fine">Uses your front camera for a moment. Nothing is saved or sent anywhere.</p>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- ======================= EXHIBIT D: KOALA MODE ======================= -->
+    <section class="exhibit exhibit--koala" id="exhibit-d" aria-labelledby="koala-title">
+      <div class="wrap">
+        <header class="report-head reveal">
+          <div class="report-head__meta">
+            <span class="exhibit__tag">Exhibit D</span>
+            <span>Annual industry report · Hug technology division</span>
+          </div>
+          <h2 class="koala-title" id="koala-title">Koala Mode&nbsp;<span class="koala-title__emoji" role="img" aria-label="koala">🐨</span></h2>
+          <p class="koala-sub">Independent analysts agree: it's the best in the industry. And it's not even close.</p>
+          <div class="hanko" role="img" aria-label="Stamp: certified number one in the industry">
+            <span>Certified</span><b>No.1</b><span>in the industry</span>
+          </div>
+        </header>
+
+        <div class="kpis">
+          <div class="kpi reveal" style="--i:0">
+            <p class="kpi__label">Coziness</p>
+            <p class="kpi__value"><span data-count="100">100</span>%</p>
+            <p class="kpi__note">Maxed out. We tried to go higher.</p>
+          </div>
+          <div class="kpi reveal" style="--i:1">
+            <p class="kpi__label">Grip strength</p>
+            <p class="kpi__value kpi__value--text">Unbreakable</p>
+            <p class="kpi__note">Tested daily. Still holding.</p>
+          </div>
+          <div class="kpi reveal" style="--i:2">
+            <p class="kpi__label">Successful escapes</p>
+            <p class="kpi__value"><span data-count="0" data-from="12">0</span></p>
+            <p class="kpi__note">Nobody has ever wanted to leave</p>
+          </div>
+          <div class="kpi reveal" style="--i:3">
+            <p class="kpi__label">Customer rating</p>
+            <p class="kpi__value">5.0 <span class="kpi__stars" aria-label="five stars">★★★★★</span></p>
+            <p class="kpi__note">Based on every hug so far</p>
+          </div>
+        </div>
+
+        <figure class="bench reveal" aria-labelledby="bench-title">
+          <figcaption>
+            <h3 id="bench-title">Hug technology benchmark</h3>
+            <p>Coziness score from 0 to 100. Higher is cozier. Hover or tap a bar for the analyst's notes.</p>
+          </figcaption>
+
+          <div class="bench__rows">
+            <button class="bench__row bench__row--hero" type="button" style="--v:100; --i:0" aria-expanded="false">
+              <span class="bench__top"><span class="bench__name">Koala Mode (Mana) 🐨</span><span class="bench__val">off the charts</span></span>
+              <span class="bench__track"><span class="bench__bar"><span class="bench__boom" aria-hidden="true">💥</span></span></span>
+              <span class="bench__note sr-only">Could not be measured. The measuring device got hugged and refused to leave.</span>
+            </button>
+            <button class="bench__row" type="button" style="--v:64; --i:1" aria-expanded="false">
+              <span class="bench__top"><span class="bench__name">Actual koalas</span><span class="bench__val">64</span></span>
+              <span class="bench__track"><span class="bench__bar"></span></span>
+              <span class="bench__note sr-only">Very cute. Smell like eucalyptus. Sleep 20 hours a day and might scratch you.</span>
+            </button>
+            <button class="bench__row" type="button" style="--v:52; --i:2" aria-expanded="false">
+              <span class="bench__top"><span class="bench__name">Weighted blankets</span><span class="bench__val">52</span></span>
+              <span class="bench__track"><span class="bench__bar"></span></span>
+              <span class="bench__note sr-only">Heavy and warm, but can't laugh at your jokes.</span>
+            </button>
+            <button class="bench__row" type="button" style="--v:45; --i:3" aria-expanded="false">
+              <span class="bench__top"><span class="bench__name">Heated blankets</span><span class="bench__val">45</span></span>
+              <span class="bench__track"><span class="bench__bar"></span></span>
+              <span class="bench__note sr-only">Cozy, right up until someone forgets to turn it off.</span>
+            </button>
+            <button class="bench__row" type="button" style="--v:38; --i:4" aria-expanded="false">
+              <span class="bench__top"><span class="bench__name">Regular hugs</span><span class="bench__val">38</span></span>
+              <span class="bench__track"><span class="bench__bar"></span></span>
+              <span class="bench__note sr-only">Perfectly respectable. Over in about three seconds.</span>
+            </button>
+            <button class="bench__row" type="button" style="--v:21; --i:5" aria-expanded="false">
+              <span class="bench__top"><span class="bench__name">Body pillows</span><span class="bench__val">21</span></span>
+              <span class="bench__track"><span class="bench__bar"></span></span>
+              <span class="bench__note sr-only">Never hugs back. Deeply disappointing.</span>
+            </button>
+          </div>
+
+          <div class="bench__axis" aria-hidden="true"><span style="--t:0">0</span><span style="--t:25">25</span><span style="--t:50">50</span><span style="--t:75">75</span><span style="--t:100">100</span></div>
+          <p class="bench__source">Source: a peer-reviewed study (the peer was me). Sample size: every hug so far.</p>
+          <div class="bench__tooltip" aria-hidden="true"></div>
+        </figure>
+
+        <div class="reviews">
+          <figure class="review reveal" style="--i:0">
+            <p class="review__stars" aria-label="5 out of 5 stars">★★★★★</p>
+            <blockquote><p>“Tried to get up for a glass of water. Was not permitted. Best night of my life.”</p></blockquote>
+            <figcaption><span class="verified">✓ Verified</span> hug recipient</figcaption>
+          </figure>
+          <figure class="review reveal" style="--i:1">
+            <p class="review__stars" aria-label="5 out of 5 stars">★★★★★</p>
+            <blockquote><p>“I haven't felt my left arm in forty minutes and I have never been happier.”</p></blockquote>
+            <figcaption><span class="verified">✓ Verified</span> hug recipient</figcaption>
+          </figure>
+          <figure class="review reveal" style="--i:2">
+            <p class="review__stars" aria-label="5 out of 5 stars">★★★★★</p>
+            <blockquote><p>“Industry-leading grip. Unmatched warmth. Zero notes.”</p></blockquote>
+            <figcaption>Hug Monthly magazine</figcaption>
+          </figure>
+          <figure class="review reveal" style="--i:3">
+            <p class="review__stars" aria-label="5 out of 5 stars">★★★★★</p>
+            <blockquote><p>“Would get koala'd again. Would get koala'd forever.”</p></blockquote>
+            <figcaption><span class="verified">✓ Verified</span> hug recipient (it's me)</figcaption>
+          </figure>
+        </div>
+
+        <div class="koala-cta reveal">
+          <button class="btn btn--big" id="koala-btn" type="button">Activate Koala Mode 🐨</button>
+          <p class="fine">Warning: extremely cozy. Not responsible for lost afternoons.</p>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- =========================== BONUS: MACHA =========================== -->
+    <section class="exhibit exhibit--macha" id="macha" aria-labelledby="macha-title">
+      <div class="wrap">
+        <header class="exhibit__head exhibit__head--center reveal">
+          <p class="exhibit__label"><span class="exhibit__tag">Bonus exhibit</span> the nickname</p>
+          <h2 class="exhibit__title" id="macha-title">The science of <em>Macha</em></h2>
+        </header>
+
+        <div class="macha-eq reveal" role="button" tabindex="0" aria-label="Mana-chan becomes Macha, which equals matcha. Tap to replay.">
+          <span class="macha-eq__word" aria-hidden="true"><span class="c k">M</span><span class="c k">a</span><span class="c d">n</span><span class="c d">a</span><span class="c d">-</span><span class="c k">c</span><span class="c k">h</span><span class="c k">a</span><span class="c d">n</span></span>
+          <span class="macha-eq__equals" aria-hidden="true">=</span>
+          <span class="macha-eq__result" aria-hidden="true">🍵</span>
+        </div>
+        <p class="macha-explain reveal">Take one Mana-chan, remove a few letters, and you get <b>Macha</b>. Like matcha, but sweeter, cozier, and with much better hugs.</p>
+
+        <div class="macha-grid">
+          <div class="whisk-station reveal">
+            <button class="bowl" id="bowl" type="button" aria-describedby="bowl-help">
+              <span class="sr-only">Whisk the matcha</span>
+              <svg class="bowl__svg" viewBox="0 0 300 300" aria-hidden="true" focusable="false">
+                <defs>
+                  <linearGradient id="glaze" x1="0" y1="0" x2="0" y2="1">
+                    <stop offset="0" stop-color="#6e4c3b"/>
+                    <stop offset="1" stop-color="#352620"/>
+                  </linearGradient>
+                  <linearGradient id="glazeShine" x1="0" y1="0" x2="1" y2="0">
+                    <stop offset="0.12" stop-color="#fff" stop-opacity="0"/>
+                    <stop offset="0.28" stop-color="#fff" stop-opacity="0.2"/>
+                    <stop offset="0.42" stop-color="#fff" stop-opacity="0"/>
+                  </linearGradient>
+                  <radialGradient id="tea" cx="0.5" cy="0.45" r="0.6">
+                    <stop offset="0" stop-color="#8fb85c"/>
+                    <stop offset="1" stop-color="#5d8833"/>
+                  </radialGradient>
+                </defs>
+                <g class="steam">
+                  <path d="M118 112 c -10 -14, 10 -22, 0 -36 c -8 -12, 6 -20, 2 -30"/>
+                  <path d="M150 104 c -10 -14, 10 -22, 0 -36 c -8 -12, 6 -20, 2 -30"/>
+                  <path d="M182 112 c -10 -14, 10 -22, 0 -36 c -8 -12, 6 -20, 2 -30"/>
+                </g>
+                <ellipse cx="150" cy="264" rx="96" ry="11" fill="rgba(30,43,18,0.28)"/>
+                <path d="M112 244 h76 l-7 16 h-62 z" fill="#8a6a50"/>
+                <path d="M38 150 C 40 214, 86 252, 150 252 C 214 252, 260 214, 262 150 Z" fill="url(#glaze)"/>
+                <path d="M38 150 C 40 214, 86 252, 150 252 C 214 252, 260 214, 262 150 Z" fill="url(#glazeShine)"/>
+                <path d="M39 152 C 58 168, 78 176, 96 166 C 110 186, 128 180, 144 170 C 158 190, 182 182, 196 170 C 214 182, 238 172, 261 152 L 262 150 L 38 150 Z" fill="#b9cf9a" opacity="0.5"/>
+                <ellipse cx="150" cy="150" rx="112" ry="28" fill="#4f3a2c"/>
+                <ellipse cx="150" cy="152" rx="104" ry="23" fill="#2b1f19"/>
+                <ellipse cx="150" cy="156" rx="96" ry="19" fill="url(#tea)"/>
+                <ellipse class="foam" cx="150" cy="156" rx="96" ry="19" fill="#e4f0c2"/>
+                <g class="bubbles" fill="#f8fce9">
+                  <circle cx="110" cy="152" r="3.2" style="--t:0.05"/>
+                  <circle cx="186" cy="151" r="2.8" style="--t:0.1"/>
+                  <circle cx="128" cy="161" r="2.4" style="--t:0.16"/>
+                  <circle cx="168" cy="160" r="3.4" style="--t:0.22"/>
+                  <circle cx="95" cy="158" r="2.2" style="--t:0.28"/>
+                  <circle cx="205" cy="157" r="2.6" style="--t:0.33"/>
+                  <circle cx="146" cy="149" r="2.2" style="--t:0.38"/>
+                  <circle cx="120" cy="166" r="2" style="--t:0.44"/>
+                  <circle cx="178" cy="166" r="2.2" style="--t:0.5"/>
+                  <circle cx="88" cy="152" r="1.8" style="--t:0.55"/>
+                  <circle cx="212" cy="152" r="2" style="--t:0.6"/>
+                  <circle cx="132" cy="147" r="1.8" style="--t:0.66"/>
+                  <circle cx="160" cy="146" r="2.4" style="--t:0.7"/>
+                  <circle cx="102" cy="164" r="1.6" style="--t:0.76"/>
+                  <circle cx="196" cy="164" r="1.8" style="--t:0.82"/>
+                  <circle cx="150" cy="167" r="2" style="--t:0.88"/>
+                </g>
+                <g class="whisk">
+                  <rect x="140" y="24" width="20" height="76" rx="9" fill="#e6cf9d"/>
+                  <rect x="140" y="50" width="20" height="4" fill="#c9ad74"/>
+                  <path d="M141 98 C 120 114, 114 136, 120 158 L 180 158 C 186 136, 180 114, 159 98 Z" fill="#efdcae"/>
+                  <g stroke="#cdb07a" stroke-width="1.4" fill="none">
+                    <path d="M146 100 C 132 118, 128 138, 130 158"/>
+                    <path d="M148 100 C 141 120, 139 140, 140 158"/>
+                    <path d="M150 100 V 158"/>
+                    <path d="M152 100 C 159 120, 161 140, 160 158"/>
+                    <path d="M154 100 C 168 118, 172 138, 170 158"/>
+                  </g>
+                  <path d="M145 100 C 139 116, 142 128, 150 136 C 158 128, 161 116, 155 100 Z" fill="#d9bf86"/>
+                </g>
+                <ellipse cx="150" cy="158" rx="35" ry="7" fill="#9fc26c"/>
+                <ellipse class="foam" cx="150" cy="158" rx="35" ry="7" fill="#e4f0c2"/>
+              </svg>
+            </button>
+            <p class="bowl-help" id="bowl-help">Tap the bowl (or scrub it in circles) to whisk your Macha</p>
+            <div class="froth">
+              <span class="froth__track"><span class="froth__fill"></span></span>
+              <p class="froth__label">Frothiness: <b>0%</b></p>
+            </div>
+          </div>
+
+          <article class="recipe reveal is-locked" aria-labelledby="recipe-title">
+            <p class="recipe__tag">Secret recipe No. 1</p>
+            <div class="recipe__body">
+              <h3 id="recipe-title">How to make one (1) Macha</h3>
+              <ul>
+                <li>1 big scoop of sunshine</li>
+                <li>2 cups of kindness</li>
+                <li>A generous handful of silliness</li>
+                <li>A pinch of sass (essential)</li>
+                <li>Koala Mode, to taste 🐨</li>
+              </ul>
+              <p class="recipe__method">Whisk gently, with lots of love, until perfectly frothy.<br>Serves: me, forever.</p>
+            </div>
+            <p class="recipe__lock"><span aria-hidden="true">🔒</span> Whisk the bowl to unlock this recipe</p>
+            <span class="recipe__stamp" aria-hidden="true">Unlocked</span>
+          </article>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- ========================== FORTUNE (OMIKUJI) ========================== -->
+    <section class="exhibit exhibit--fortune" id="fortune" aria-labelledby="fortune-title">
+      <div class="sky" aria-hidden="true">
+        <span class="glow" style="--x:8%; --y:20%; --s:220px; --d:0s"></span>
+        <span class="glow" style="--x:78%; --y:12%; --s:180px; --d:-4s"></span>
+        <span class="glow" style="--x:62%; --y:64%; --s:260px; --d:-8s"></span>
+        <span class="glow" style="--x:14%; --y:72%; --s:160px; --d:-2s"></span>
+      </div>
+
+      <div class="wrap">
+        <header class="exhibit__head exhibit__head--center reveal">
+          <p class="exhibit__label"><span class="exhibit__tag">One more thing</span> today's fortune</p>
+          <h2 class="exhibit__title" id="fortune-title">Shake for your fortune <span aria-hidden="true">🏮</span></h2>
+          <p class="exhibit__sub">Fair warning: this fortune box is rigged. In your favor.</p>
+        </header>
+
+        <div class="omikuji reveal">
+          <button class="omikuji__box" id="omikuji-btn" type="button" aria-controls="fortune-slip">
+            <span class="sr-only">Shake the fortune box</span>
+            <svg class="omikuji__svg" viewBox="0 0 160 250" aria-hidden="true" focusable="false">
+              <defs>
+                <clipPath id="stickClip"><rect x="0" y="0" width="160" height="45"/></clipPath>
+              </defs>
+              <polygon points="22,44 50,30 110,30 138,44 110,58 50,58" fill="#efbd7f"/>
+              <ellipse cx="80" cy="44" rx="9" ry="4.5" fill="#5a3418"/>
+              <g clip-path="url(#stickClip)">
+                <g class="omikuji__stick">
+                  <rect x="75" y="14" width="10" height="90" rx="2" fill="#f4e4bd"/>
+                  <rect x="75" y="14" width="10" height="14" rx="2" fill="#d2382f"/>
+                </g>
+              </g>
+              <polygon points="22,44 50,58 50,232 22,218" fill="#b8763d"/>
+              <rect x="50" y="58" width="60" height="174" fill="#d8924f"/>
+              <polygon points="110,58 138,44 138,218 110,232" fill="#a5642d"/>
+              <polygon points="22,62 50,76 50,92 22,78" fill="#b52e26"/>
+              <rect x="50" y="76" width="60" height="16" fill="#d2382f"/>
+              <polygon points="110,76 138,62 138,78 110,92" fill="#a82a22"/>
+              <polygon points="22,190 50,204 50,214 22,200" fill="#b52e26"/>
+              <rect x="50" y="204" width="60" height="10" fill="#d2382f"/>
+              <polygon points="110,204 138,190 138,200 110,214" fill="#a82a22"/>
+              <rect x="61" y="104" width="38" height="88" rx="3" fill="#fffaf0" stroke="#d2382f" stroke-width="2"/>
+              <text x="80" y="148" transform="rotate(90 80 148)" text-anchor="middle" dominant-baseline="central" textLength="72" lengthAdjust="spacing" class="omikuji__label">FORTUNE</text>
+              <path d="M56 112 v64 M104 104 v80 M30 100 v80 M132 98 v84" stroke="rgba(0,0,0,0.07)" stroke-width="2"/>
+            </svg>
+          </button>
+          <p class="omikuji__hint">Tap the box to shake it</p>
+        </div>
+
+        <article class="slip" id="fortune-slip" hidden aria-live="polite">
+          <p class="slip__band"><span>Fortune No. <span data-f="no">01</span></span><span aria-hidden="true">★ ★ ★</span></p>
+          <h3 class="slip__luck">Great Blessing</h3>
+          <p class="slip__deco" aria-hidden="true">✦ ✦ ✦</p>
+          <p class="slip__msg" data-f="msg"></p>
+          <dl class="slip__grid">
+            <div><dt>Lucky item</dt><dd data-f="item"></dd></div>
+            <div><dt>Lucky color</dt><dd data-f="color"></dd></div>
+            <div><dt>Love</dt><dd data-f="love"></dd></div>
+            <div><dt>Hugs</dt><dd data-f="hugs"></dd></div>
+          </dl>
+          <button class="btn btn--small" id="omikuji-again" type="button">Draw again (still rigged)</button>
+        </article>
+
+        <p class="fortune-stats" aria-live="polite">Fortunes drawn: <b data-stat="drawn">0</b> · Great Blessings: <b data-stat="great">0</b> · Accuracy: <b>100%</b></p>
+      </div>
+    </section>
+
+
+    <!-- ============================ THE VERDICT ============================ -->
+    <section class="verdict" id="verdict" aria-labelledby="verdict-title">
+      <div class="sun" aria-hidden="true"></div>
+
+      <div class="wrap">
+        <header class="verdict__head reveal">
+          <p class="exhibit__label"><span class="exhibit__tag">The verdict</span> after reviewing all of the evidence</p>
+          <h2 class="verdict__title" id="verdict-title">Mana is <em>the best.</em></h2>
+          <div class="hanko hanko--verdict" role="img" aria-label="Stamp: case closed">
+            <span>Case</span><b>Closed</b><span>💚</span>
+          </div>
+        </header>
+
+        <article class="love-letter reveal">
+          <span class="tape tape--l" aria-hidden="true"></span>
+          <span class="tape tape--r" aria-hidden="true"></span>
+          <p class="love-letter__hi">Dear Macha,</p>
+          <p>I made you a whole website, because “you're the best” just didn't fit in one text.</p>
+          <p>You're an awesome girlfriend, a seriously great teacher, the most beautiful person I know, and your koala mode is (as scientifically proven above) the best in the industry.</p>
+          <p>Thank you for being exactly, completely you. I'm so lucky I get to be yours.</p>
+          <p class="love-letter__sign">Love you lots,<br>your biggest fan 💚</p>
+        </article>
+
+        <div class="coupon reveal">
+          <span class="coupon__icon" aria-hidden="true">🐨</span>
+          <div class="coupon__body">
+            <p class="coupon__tag">Coupon</p>
+            <h3>Good for one (1) Koala Mode session</h3>
+            <p>Redeemable anytime. Never expires. Unlimited refills. Non-transferable (obviously).</p>
+          </div>
+          <span class="coupon__stub" aria-hidden="true">No.<br>∞</span>
+        </div>
+
+        <div class="finale-cta reveal">
+          <button class="btn btn--big btn--sunrise" id="celebrate-btn" type="button">Tap to celebrate 🎉</button>
+        </div>
+      </div>
+
+      <footer class="footer">
+        <p>Made with 💚, 🍵 and an unreasonable amount of love. Just for Mana.</p>
+        <a class="back-top" href="#top"><span class="back-top__koala" aria-hidden="true">🐨</span> Back to the top</a>
+      </footer>
+    </section>
+  </main>
+
+
+  <!-- ============================ KOALA MODE ============================ -->
+  <div class="koala-overlay" id="koala-overlay" hidden>
+    <div class="koala-overlay__bg"></div>
+    <div class="koala-card" role="dialog" aria-modal="true" aria-labelledby="koala-dialog-title" aria-describedby="koala-dialog-text">
+      <div class="koala-hug" aria-hidden="true">
+        <span class="koala-hug__arm koala-hug__arm--l"></span>
+        <span class="koala-hug__face">🐨</span>
+        <span class="koala-hug__arm koala-hug__arm--r"></span>
+      </div>
+      <p class="koala-card__kicker">System status</p>
+      <h2 id="koala-dialog-title">Koala Mode: <span>activated</span></h2>
+      <p id="koala-dialog-text">You are now being hugged. Resistance is futile. Please enjoy your stay.</p>
+      <div class="hugmeter" aria-hidden="true">
+        <span>Hug strength</span>
+        <span class="hugmeter__track"><span class="hugmeter__fill"></span></span>
+        <b>MAX</b>
+      </div>
+      <button class="escape-btn" type="button">Escape (not recommended)</button>
+    </div>
+  </div>
+
+  <div class="toast" role="status" aria-live="polite"></div>
+</body>
+</html>
